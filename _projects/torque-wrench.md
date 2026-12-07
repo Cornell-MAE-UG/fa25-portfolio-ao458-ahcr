@@ -8,8 +8,6 @@ image: /assets/images/figure3.png
 
 Group Members: Jenny Wu, Azra Ozgen, Anya Besana
 
----
-
 ## The Baseline Design
 
 ### Hand Calculation Results
