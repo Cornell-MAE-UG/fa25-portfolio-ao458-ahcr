@@ -58,7 +58,7 @@ machinability rating, average
 
 <!-- 📷 INSERT IMAGE: Figure 1 -->
 <p align="center">
-  <img src="images/figure1.png" alt="Figure 1: maximum and minimum normal stress from FEM analysis" width="700">
+  <img src="{{ site.baseurl }}/assets/images/figure1.png" alt="Figure 1: maximum and minimum normal stress from FEM analysis" width="700">
 </p>
 <p align="center"><em>Figure 1: maximum and minimum normal stress from FEM analysis</em></p>
 
@@ -68,7 +68,7 @@ machinability rating, average
 
 <!-- 📷 INSERT IMAGE: Figure 2 -->
 <p align="center">
-  <img src="images/figure2.png" alt="Figure 2: total deformation from FEM analysis" width="700">
+  <img src="{{ site.baseurl }}/assets/images/figure2.png" alt="Figure 2: total deformation from FEM analysis" width="700">
 </p>
 <p align="center"><em>Figure 2: total deformation from FEM analysis</em></p>
 
@@ -117,13 +117,13 @@ machinability rating, moderate
 
 <!-- 📷 INSERT IMAGE: Figure 3 -->
 <p align="center">
-  <img src="images/figure3.png" alt="Figure 3: CAD model of the redesigned wrench" width="700">
+  <img src="{{ site.baseurl }}/assets/images/figure3.png" alt="Figure 3: CAD model of the redesigned wrench" width="700">
 </p>
 <p align="center"><em>Figure 3: CAD model of the redesigned wrench</em></p>
 
 <!-- 📷 INSERT IMAGE: Figure 4 -->
 <p align="center">
-  <img src="images/figure4.png" alt="Figure 4: Dimensioned engineering drawing" width="700">
+  <img src="{{ site.baseurl }}/assets/images/figure4.png" alt="Figure 4: Dimensioned engineering drawing" width="700">
 </p>
 <p align="center"><em>Figure 4: Dimensioned engineering drawing</em></p>
 
@@ -137,7 +137,7 @@ The wrench handle has a rectangular cross section with a width of 0.42 in (10.67
 
 <!-- 📷 INSERT IMAGE: Figure 5 -->
 <p align="center">
-  <img src="images/figure5.png" alt="Figure 5: Applied FEM boundary conditions" width="700">
+  <img src="{{ site.baseurl }}/assets/images/figure5.png" alt="Figure 5: Applied FEM boundary conditions" width="700">
 </p>
 <p align="center"><em>Figure 5: Applied FEM boundary conditions</em></p>
 
@@ -148,7 +148,7 @@ The wrench handle has a rectangular cross section with a width of 0.42 in (10.67
 
 <!-- 📷 INSERT IMAGE: Figure 6 -->
 <p align="center">
-  <img src="images/figure6.png" alt="Figure 6: Total deformation of the redesigned wrench" width="700">
+  <img src="{{ site.baseurl }}/assets/images/figure6.png" alt="Figure 6: Total deformation of the redesigned wrench" width="700">
 </p>
 <p align="center"><em>Figure 6: Total deformation of the redesigned wrench</em></p>
 
@@ -158,7 +158,7 @@ The wrench handle has a rectangular cross section with a width of 0.42 in (10.67
 
 <!-- 📷 INSERT IMAGE: Figure 7 -->
 <p align="center">
-  <img src="images/figure7.png" alt="Figure 7: Normal stress distribution of the redesigned wrench" width="700">
+  <img src="{{ site.baseurl }}/assets/images/figure7.png" alt="Figure 7: Normal stress distribution of the redesigned wrench" width="700">
 </p>
 <p align="center"><em>Figure 7: Normal stress distribution of the redesigned wrench</em></p>
 
