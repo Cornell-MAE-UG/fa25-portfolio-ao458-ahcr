@@ -6,7 +6,6 @@ technologies: []
 image: /assets/images/function-graph.png
 ---
 
-<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
