@@ -1,3 +1,9 @@
+---
+layout: project
+title: Torque Wrench Design Project
+description: MAE 3270 Design Project
+image: /assets/images/figure3.png
+---
 # MAE 3270 Design Project
 
 Group Members: Jenny Wu, Azra Ozgen, Anya Besana
